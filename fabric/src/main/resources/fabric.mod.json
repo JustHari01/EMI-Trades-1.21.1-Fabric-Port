@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "emitrades",
+  "version": "${version}",
+
+  "name": "EMI Trades (UNOFFICIAL)",
+  "description": "Browse villager and wandering trader offers in EMI on Minecraft 1.21.1 with Fabric. This community port was made with AI assistance.",
+  "authors": [
+    "Prismwork",
+    "Flamarine",
+    "JustHari01"
+  ],
+
+  "license": "MIT",
+  "icon": "icon.png",
+  "accessWidener": "emitrades.accesswidener",
+
+  "environment": "client",
+  "entrypoints": {
+    "emi": [
+      "io.github.prismwork.emitrades.EMITradesPlugin"
+    ]
+  },
+
+  "contact": {
+    "sources": "https://github.com/JustHari01/EMI-Trades-1.21.1-Fabric-Port"
+  },
+
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "emi": ">=1.1.24+1.21.1"
+  }
+}
