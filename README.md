@@ -28,4 +28,3 @@ The port was launched in a Minecraft 1.21.1 Fabric singleplayer test world with 
 
 This is an unofficial community port and is not affiliated with or endorsed by Prismwork or Flamarine. Upstream code and the original bundled icon are distributed under the MIT License; see [LICENSE](LICENSE) for the copyright notice and terms. Port changes are also under MIT. The 512x512 project-page icon in assets/project-icon.png is a nearest-neighbor resize of the original 128x128 upstream icon, used under MIT.
 
-This 1.21.1 port was made with AI assistance.
